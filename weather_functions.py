@@ -1,13 +1,19 @@
 def c_to_f(c):
-    pass
+
+    return c * 9/5 + 32
 
 
 def feels_like(temp, wind):
-    pass
+    if wind > 10:
 
+        its_like = temp - wind / 5
+        
+        return its_like
+
+    return temp     
 
 def clothing_advice(temp):
-    pass
+    if 
 
 
 def weather_emoji(temp, rain):
